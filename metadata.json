@@ -1,0 +1,6 @@
+{
+  "name": "AGM Hotel",
+  "description": "AGM Hotel smart table-QR ordering, real-time kitchen display with voice announcements, reception desk, and owner console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
